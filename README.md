@@ -4,9 +4,7 @@
 > Laboratório pessoal para aprender Kafka e Kafka Serverless sem subir cluster.
 > Não representa produto, marca ou empresa real.
 
-Dashboard visual e interativo do fluxo de um tópico Kafka — keys, partitions, consumer groups, offsets, Dead Letter Topic e quotas serverless — 100% no browser.
-
-**Live:** depois do deploy, [GitHub Pages](https://olucasleitedev.github.io/kafka-serverless-simulator/)
+Dashboard visual e interativo do fluxo de um tópico Kafka — keys, partitions, consumer groups, offsets, Dead Letter Topic e quotas serverless — 100% no browser. Roda só na sua máquina (`npm run dev`). Sem site publicado.
 
 ---
 
@@ -70,7 +68,7 @@ Não precisa de Docker, broker, AWS nem LocalStack. O cluster é um modelo de en
 - React + TypeScript + Vite
 - Zustand (estado da simulação)
 - Murmur2 (partitioner padrão do Kafka, simplificado)
-- GitHub Pages
+- Roda local com Vite
 
 ## Licença
 
